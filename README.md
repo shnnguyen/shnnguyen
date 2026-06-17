@@ -1,5 +1,5 @@
 # Hello, I'm Shawn Nguyen
-## Aspiring Software Developer | San Jose State University Graduate
+## Aspiring Data Professional| Marketing | ANalytics| | San Jose State University Graduate
 
 I'm a San Jose State University graduate with a passion for creating efficient, user-friendly 
 applications and contributing to open-source projects. I focus on full-stack development and cloud computing.
@@ -10,8 +10,8 @@ applications and contributing to open-source projects. I focus on full-stack dev
 - Developing a student resource management system
 
 ### 🌱 I'm currently learning
-- Advanced JavaScript concepts
-- Cloud computing fundamentals
+- Python
+- Data Visualizations/SQL/Data
 - Docker containerization
 
 ### 💻 Technical Skills
